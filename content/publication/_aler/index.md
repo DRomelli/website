@@ -45,7 +45,7 @@ Forthcoming at American Law and Economics Review (October 2024).
 
 ## Media Coverage
 
-- [Banque de France Blog](https://www.ilsole24ore.com/art/le-banche-centrali-comunicano-piu-ma-informano-meno-AErMF2MC?refresh_ce=1)
+- [Banque de France Blog](https://blocnotesdeleco.banque-france.fr/billet-de-blog/la-gouvernance-des-banques-centrales-un-monde-dhommes)
 - [Les Echos (French)](http://www.lesechos.fr/finance-marches/marches-financiers/021502874358-banques-centrales-la-lente-feminisation-des-comites-de-politique-monetaire-1177771.php)
 - [IMF Finance & Development](http://www.imf.org/external/pubs/ft/fandd/2016/12/khan.htm)
 - [Live Mint](https://www.livemint.com/Home-Page/YExOjQO3PrJNGrdfS8hobP/How-women-can-improve-monetary-policy.html)
