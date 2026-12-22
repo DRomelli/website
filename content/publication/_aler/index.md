@@ -53,3 +53,4 @@ Forthcoming at American Law and Economics Review (October 2024).
 - [World Economic Forum](https://www.weforum.org/agenda/2018/09/women-matter-in-monetary-policy-making-heres-why/)
 - [Reuters, November 2026](https://www.reuters.com/sustainability/society-equity/ecbs-gender-gap-set-widen-further-after-lagarde-exit-2026-11-27/)
 - [RTE, November 2026](https://www.rte.ie/news/business/2026/1127/1600895-ecbs-gender-gap-set-to-widen-further-after-lagarde-exit/)
+- [ESG Business Review (Korean), November 2026](https://www.esgbusinessreview.kr/news/articleView.html?idxno=7287)
